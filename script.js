@@ -31,8 +31,24 @@ function validarTelefone() {
   return true;
 }
 
+// E-mail: precisa ter formato nome@dominio.com
+function validarEmail() {
+  const valor = document.getElementById("email").value.trim();
+  const formatoValido = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(valor);
+
+  if (!formatoValido) {
+    mostrarErro("email", "Insira um e-mail válido");
+    return false;
+  }
+
+  limparErro("email");
+  return true;
+}
+
 // Quando clicar em "Fazer inscrição"
 formulario.addEventListener("submit", function (evento) {
   evento.preventDefault(); // impede a página de recarregar
+
   validarTelefone();
+  validarEmail();
 });
