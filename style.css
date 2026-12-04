@@ -140,9 +140,13 @@ button {
   color: #fff;
 }
 
-/* Painel azul da direita */
+/* Painel azul da direita, com a imagem do Figma */
 .painel-lateral {
-  background: var(--azul);
+  background-color: var(--azul);
+  background-image: url("img/painel.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
 }
 
 /* Em telas pequenas: uma coluna só, sem o painel azul */
