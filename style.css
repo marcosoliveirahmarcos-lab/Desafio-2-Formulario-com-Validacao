@@ -29,27 +29,27 @@ body {
 
 .area-formulario {
   width: 100%;
-  max-width: 560px;
+  max-width: 480px;
   margin: 0 auto;
-  padding: 48px 40px;
+  padding: 32px 40px;
 }
 
 h1 {
-  font-size: 24px;
+  font-size: 20px;
   font-weight: 600;
-  margin-bottom: 8px;
+  margin-bottom: 6px;
 }
 
 .subtitulo {
-  font-size: 14px;
+  font-size: 12px;
   color: var(--texto-suave);
-  margin-bottom: 32px;
+  margin-bottom: 24px;
 }
 
 h2 {
-  font-size: 16px;
+  font-size: 14px;
   font-weight: 600;
-  margin-bottom: 20px;
+  margin-bottom: 16px;
 }
 
 /* Cada campo: label em cima, input, erro embaixo */
@@ -57,23 +57,23 @@ h2 {
   display: flex;
   flex-direction: column;
   gap: 6px;
-  margin-bottom: 18px;
+  margin-bottom: 14px;
 }
 
 label {
-  font-size: 13px;
+  font-size: 12px;
   color: var(--texto-suave);
 }
 
 input,
 select {
-  height: 44px;
+  height: 38px;
   padding: 0 12px;
   border: 1px solid var(--borda);
   border-radius: 6px;
   background: #fff;
   font: inherit;
-  font-size: 14px;
+  font-size: 13px;
 }
 
 input:focus,
@@ -88,7 +88,7 @@ input.invalido {
 }
 
 .erro {
-  font-size: 12px;
+  font-size: 11px;
   color: var(--erro);
 }
 
@@ -97,13 +97,13 @@ input.invalido {
   display: flex;
   align-items: flex-start;
   gap: 10px;
-  margin: 24px 0;
-  font-size: 13px;
+  margin: 20px 0;
+  font-size: 12px;
 }
 
 .termos input {
-  width: 16px;
-  height: 16px;
+  width: 14px;
+  height: 14px;
   margin-top: 3px;
 }
 
@@ -120,11 +120,11 @@ input.invalido {
 }
 
 button {
-  height: 40px;
-  padding: 0 20px;
+  height: 36px;
+  padding: 0 18px;
   border-radius: 6px;
   font: inherit;
-  font-size: 14px;
+  font-size: 13px;
   cursor: pointer;
 }
 
@@ -140,11 +140,11 @@ button {
   color: #fff;
 }
 
-/* Painel azul da direita, com a imagem do Figma */
+/* Painel azul da direita, com a imagem do Figma no tamanho original */
 .painel-lateral {
   background-color: var(--azul);
   background-image: url("img/painel.png");
-  background-size: contain;
+  background-size: auto;
   background-repeat: no-repeat;
   background-position: center;
 }
@@ -160,6 +160,6 @@ button {
   }
 
   .area-formulario {
-    padding: 32px 20px;
+    padding: 24px 20px;
   }
 }
